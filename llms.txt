@@ -24,6 +24,9 @@
 - [Best Tree Service for Portland Properties](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/best-tree-service/): Find the best tree service for your Portland property with help for removal, pruning and maintenance. Call Urban Timber today to discuss your trees.
 - [Local Tree Service for Portland Tree Care](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/local-tree-service/): Looking for a local tree service in Portland? Get help with pruning, removal and tree care planning from Urban Timber. Call today to discuss your property.
 
+## Newsroom
+- [Urban Timber Offers Portland Readers a New Guide to Tree Removal](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/news/2026-12-13-urban-timber-offers-portland-readers-a-new-guide/): Urban Timber has published a Portland tree removal guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-13)
+
 ## Pages
 - [Tree Service in Portland, Oregon](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/): Get thoughtful tree care for healthier, safer properties across Portland from Urban Timber’s arborist team. Call +1503-449-4066.
 - [About Portland Tree Service by Urban Timber](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/about/): About Portland Tree Service by Urban Timber, Portland.
@@ -31,3 +34,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/portland-tree-service-by-urban-timber/news/rss.xml)
